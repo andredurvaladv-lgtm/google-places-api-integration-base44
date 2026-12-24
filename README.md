@@ -10,7 +10,7 @@ O código do site fica no próprio Base44 e não está neste repositório. Aqui 
 |---|---|
 | `favicon-andre-advogado/final-ramo-sem-fundo/` | Ícone escolhido (ramo de oliveira, sem fundo) em todos os tamanhos: SVG, ICO, PNG 16 a 512, apple-touch-icon, ícones Android e o prompt usado no Base44 |
 | `favicon-andre-advogado/ramo/`, `simbolos/`, `opcoes/`, `antigos/` | Alternativas consideradas e descartadas, guardadas como histórico |
-| `conteudo/` | Rascunhos de páginas de conteúdo, aguardando revisão antes de publicar |
+| `conteudo/` | Textos das páginas de conteúdo. `rascunho-plano-de-saude-negou-cirurgia.md` foi aprovado e montado no site em `/areas-juridicas/direito-medico-e-da-saude/plano-de-saude-negou-cirurgia` |
 
 ## Resumo do que foi feito no site
 
