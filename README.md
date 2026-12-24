@@ -12,6 +12,7 @@ O código do site fica no próprio Base44 e não está neste repositório. Aqui 
 | `favicon-andre-advogado/ramo/`, `simbolos/`, `opcoes/`, `antigos/` | Alternativas consideradas e descartadas, guardadas como histórico |
 | `conteudo/` | Textos aprovados das páginas de conteúdo, já publicados no site: `rascunho-plano-de-saude-negou-cirurgia.md` em `/areas-juridicas/direito-medico-e-da-saude/plano-de-saude-negou-cirurgia`, `rascunho-reajuste-abusivo-plano-de-saude.md` em `/areas-juridicas/direito-medico-e-da-saude/reajuste-abusivo-plano-de-saude`, `rascunho-plano-cancelado-por-atraso.md` em `/areas-juridicas/direito-medico-e-da-saude/plano-de-saude-cancelado-por-atraso`, `rascunho-inss-negou-beneficio.md` em `/areas-juridicas/direito-previdenciario/inss-negou-beneficio`, `rascunho-verbas-rescisorias-demissao.md` em `/areas-juridicas/direito-do-trabalho/verbas-rescisorias-demissao`, `rascunho-faculdade-reter-diploma.md` em `/areas-juridicas/direito-estudantil/faculdade-reter-diploma-divida` e `rascunho-isencao-ir-doenca-grave.md` em `/areas-juridicas/direito-tributario/isencao-ir-doenca-grave` |
 | `perfil-google/` | Checklist para completar o Perfil da Empresa no Google, com descrição sugerida, regras do Google e da OAB e ideias de atualizações |
+| `acompanhamento/` | Registro das visitas ao site e dos contatos recebidos (dados do Analytics do Base44), medição a medição |
 
 ## Resumo do que foi feito no site
 
