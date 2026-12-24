@@ -1,0 +1,40 @@
+Faça apenas os 3 ajustes abaixo. Não altere cores, fontes, logotipo do cabeçalho, layout, textos, imagens, outras páginas, formulários ou integrações.
+
+1) ÍCONE DA ABA (FAVICON) — novo símbolo do escritório: ramo de oliveira com azeitona dourada, SEM fundo
+- Crie o arquivo public/favicon.svg com EXATAMENTE este código (ele fica azul na aba clara e muda sozinho para claro no modo escuro):
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="61 58 400 400">
+  <style>@media (prefers-color-scheme: dark){.fg{fill:#E8EEF4;stroke:#E8EEF4}}</style>
+  <g class="fg" fill="#102A42" stroke="#102A42">
+    <path d="M150 424 Q 236 300 340 154" stroke-width="26" stroke-linecap="round" fill="none"/>
+    <path d="M214 338 Q 200 233 98 262 Q 112 367 214 338 Z" stroke="none"/>
+    <path d="M262 272 Q 360 323 396 218 Q 297 167 262 272 Z" stroke="none"/>
+    <path d="M300 218 Q 336 118 232 96 Q 196 196 300 218 Z" stroke="none"/>
+    <path d="M340 154 Q 424 146 404 64 Q 320 72 340 154 Z" stroke="none"/>
+    <path d="M196 358 Q 218 344 240 352" stroke-width="14" stroke-linecap="round" fill="none"/>
+  </g>
+  <ellipse cx="262" cy="392" rx="46" ry="58" transform="rotate(-30 262 392)" fill="#C9A24A"/>
+</svg>
+
+- Use as imagens anexadas: favicon-32.png (ícone PNG de reserva), apple-touch-icon.png (iPhone, 180x180) e android-512.png (Android/manifest; gere também 192x192).
+- No <head> de todas as páginas, substitua o ícone atual por:
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+- Não use esse símbolo em nenhum outro lugar do site; o logotipo do cabeçalho continua igual.
+
+2) NOME NA ABA
+- Página inicial: title exatamente "André Advogado".
+- Demais páginas: "{Nome da página} — André Advogado" (ex.: "Contato — André Advogado", "Avaliações no Google — André Advogado", "Direito do Trabalho — André Advogado").
+- og:site_name e nome do app no manifest: "André Advogado".
+- Mantenha as meta descriptions como estão (com o nome completo do escritório e a OAB) e o nome jurídico completo no rodapé.
+
+3) BOTÃO DE MENU NO CELULAR (mais discreto e proporcional)
+- Remova a borda, o fundo azul-claro e a palavra "MENU".
+- Deixe só o ícone de três linhas finas (20px, traço de 1.5px, na cor institucional), alinhado à direita e centralizado verticalmente com o logotipo.
+- Mantenha a área de toque invisível de 44x44px.
+- Ao abrir, o ícone vira um "X" do mesmo tamanho, com transição suave de 150ms.
+- aria-label="Abrir menu" / "Fechar menu".
+- No computador, nada muda.
+
+Confira em celular, tablet e computador que o menu abre e fecha normalmente e que o novo ícone aparece na aba (clara e escura).

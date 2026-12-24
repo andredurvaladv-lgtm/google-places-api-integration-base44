@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="61 58 400 400">
+  <style>@media (prefers-color-scheme: dark){.fg{fill:#E8EEF4;stroke:#E8EEF4}}</style>
+  <g class="fg" fill="#102A42" stroke="#102A42">
+    <path d="M150 424 Q 236 300 340 154" stroke-width="26" stroke-linecap="round" fill="none"/>
+    <path d="M214 338 Q 200 233 98 262 Q 112 367 214 338 Z" stroke="none"/>
+    <path d="M262 272 Q 360 323 396 218 Q 297 167 262 272 Z" stroke="none"/>
+    <path d="M300 218 Q 336 118 232 96 Q 196 196 300 218 Z" stroke="none"/>
+    <path d="M340 154 Q 424 146 404 64 Q 320 72 340 154 Z" stroke="none"/>
+    <path d="M196 358 Q 218 344 240 352" stroke-width="14" stroke-linecap="round" fill="none"/>
+  </g>
+  <ellipse cx="262" cy="392" rx="46" ry="58" transform="rotate(-30 262 392)" fill="#C9A24A"/>
+</svg>

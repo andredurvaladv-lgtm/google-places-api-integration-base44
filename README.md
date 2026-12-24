@@ -1,1 +1,22 @@
 # google-places-api-integration-base44
+
+Arquivos de trabalho do site **andreadv.com** (André Oliveira Advogado), feito no Base44.
+
+O código do site fica no próprio Base44 e não está neste repositório. Aqui ficam os materiais produzidos em volta dele.
+
+## Conteúdo
+
+| Pasta | O que tem |
+|---|---|
+| `favicon-andre-advogado/final-ramo-sem-fundo/` | Ícone escolhido (ramo de oliveira, sem fundo) em todos os tamanhos: SVG, ICO, PNG 16 a 512, apple-touch-icon, ícones Android e o prompt usado no Base44 |
+| `favicon-andre-advogado/ramo/`, `simbolos/`, `opcoes/`, `antigos/` | Alternativas consideradas e descartadas, guardadas como histórico |
+| `conteudo/` | Rascunhos de páginas de conteúdo, aguardando revisão antes de publicar |
+
+## Resumo do que foi feito no site
+
+- **Avaliações do Google:** a integração usa a Places API (New) com a chave guardada nos Secrets do Base44 (`GOOGLE_PLACES_API_KEY`, `GOOGLE_PLACE_ID`). Como não há faturamento ativo, a API só entrega a nota e o total de avaliações. Os textos das avaliações são cadastrados manualmente no painel /admin.
+- **Identidade:** o site se chama "André Oliveira Advogado" nos títulos, nos dados para o Google, no manifest e no nome do app no Base44.
+- **SEO técnico:** descrições próprias por página, sitemap e llms.txt gerados pelo app (`src/routes/sitemap[.]xml.js` e `src/routes/llms[.]txt.js` no Base44), noindex nas páginas de login e no painel, redirecionamento 301 de oliveiradireito.com para andreadv.com.
+- **Search Console:** a propriedade https://andreadv.com/ está verificada pelo Base44 e o sitemap foi enviado.
+
+Nenhuma chave, senha ou credencial é guardada neste repositório.
