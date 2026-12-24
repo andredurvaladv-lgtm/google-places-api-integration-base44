@@ -20,5 +20,6 @@ O código do site fica no próprio Base44 e não está neste repositório. Aqui 
 - **Identidade:** o site se chama "André Oliveira Advogado" nos títulos, nos dados para o Google, no manifest e no nome do app no Base44.
 - **SEO técnico:** descrições próprias por página, sitemap e llms.txt gerados pelo app (`src/routes/sitemap[.]xml.js` e `src/routes/llms[.]txt.js` no Base44), noindex nas páginas de login e no painel, redirecionamento 301 de oliveiradireito.com para andreadv.com.
 - **Search Console:** a propriedade https://andreadv.com/ está verificada pelo Base44 e o sitemap foi enviado.
+- **Google Analytics 4 (G-7TLC98576V):** só é carregado depois que o visitante clica em "Aceitar" no aviso de cookies (`src/lib/consentimento.js` e `src/components/site/AvisoCookies.jsx` no Base44). Os sinais de publicidade ficam desligados, a página /admin fica de fora, os cliques no WhatsApp e no e-mail também são enviados ao Analytics, e o item 8 da Política de Privacidade explica tudo isso. O contêiner do Tag Manager (GTM-WZ8XSX86) não é usado. O ID de medição é público por natureza e não é uma credencial.
 
 Nenhuma chave, senha ou credencial é guardada neste repositório.

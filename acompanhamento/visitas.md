@@ -31,6 +31,10 @@ Fonte: Analytics do Base44 (eventos de abertura do site), sem tráfego do editor
 
 **Search Console (últimos 28 dias):** 0 cliques e 0 impressões (propriedade nova).
 
+## Observação — Google Analytics (desde 24/12/2026)
+
+O Google Analytics (G-7TLC98576V) passou a funcionar em 24/12/2026, mas só conta quem aceita o aviso de cookies. Por isso, os números dele são menores que os do Base44. Este acompanhamento continua usando os números do Base44, que contam todas as visitas.
+
 ## Próximas medições
 
 - 07/01/2027: primeira comparação, 2 semanas depois dos 7 guias.
