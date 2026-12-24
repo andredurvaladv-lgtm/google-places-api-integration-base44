@@ -36,8 +36,7 @@ Se o escritório for em coworking ou sala compartilhada, ele só vale se você a
 
 ## 3. Horários
 
-- [ ] **Horário normal: segunda a sábado, das 08h às 18h**, igual ao do site.
-- [ ] ⭐ **Horários especiais para os feriados de fim de ano** (25/12 e 01/01, e os outros dias em que não atender). Perfis com horário atualizado nos feriados tendem a ser mais bem avaliados pelo Google, e evitam que alguém ligue e você não atenda. **Faça hoje, por causa do Natal.**
+- [x] **Horários:** ficam como já estão no perfil do Google (decisão do advogado). O site usa o mesmo horário: segunda a sábado, das 08h às 18h.
 
 ## 4. Descrição (até 750 caracteres)
 
