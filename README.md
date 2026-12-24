@@ -10,7 +10,8 @@ O código do site fica no próprio Base44 e não está neste repositório. Aqui 
 |---|---|
 | `favicon-andre-advogado/final-ramo-sem-fundo/` | Ícone escolhido (ramo de oliveira, sem fundo) em todos os tamanhos: SVG, ICO, PNG 16 a 512, apple-touch-icon, ícones Android e o prompt usado no Base44 |
 | `favicon-andre-advogado/ramo/`, `simbolos/`, `opcoes/`, `antigos/` | Alternativas consideradas e descartadas, guardadas como histórico |
-| `conteudo/` | Textos aprovados das páginas de conteúdo, já publicados no site: `rascunho-plano-de-saude-negou-cirurgia.md` em `/areas-juridicas/direito-medico-e-da-saude/plano-de-saude-negou-cirurgia` , `rascunho-reajuste-abusivo-plano-de-saude.md` em `/areas-juridicas/direito-medico-e-da-saude/reajuste-abusivo-plano-de-saude` e `rascunho-plano-cancelado-por-atraso.md` em `/areas-juridicas/direito-medico-e-da-saude/plano-de-saude-cancelado-por-atraso` |
+| `conteudo/` | Textos aprovados das páginas de conteúdo, já publicados no site: `rascunho-plano-de-saude-negou-cirurgia.md` em `/areas-juridicas/direito-medico-e-da-saude/plano-de-saude-negou-cirurgia`, `rascunho-reajuste-abusivo-plano-de-saude.md` em `/areas-juridicas/direito-medico-e-da-saude/reajuste-abusivo-plano-de-saude` e `rascunho-plano-cancelado-por-atraso.md` em `/areas-juridicas/direito-medico-e-da-saude/plano-de-saude-cancelado-por-atraso` |
+| `perfil-google/` | Checklist para completar o Perfil da Empresa no Google, com descrição sugerida, regras do Google e da OAB e ideias de atualizações |
 
 ## Resumo do que foi feito no site
 
