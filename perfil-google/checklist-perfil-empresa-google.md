@@ -21,14 +21,18 @@ Legenda: ⭐ = mais importante para aparecer nas buscas locais.
 
 ## 2. Endereço e área atendida
 
-Escolha **uma** das duas situações:
+**Você tem escritório e recebe clientes. Então:**
 
-- [ ] **Recebe clientes em um escritório com placa e horário de atendimento?** Mostre o endereço completo, igual em todos os lugares (site, Instagram, OAB).
-- [ ] **Atende na casa do cliente, por telefone ou on-line, sem receber clientes no local?** **Oculte o endereço** e cadastre as **áreas atendidas**: até 20 cidades ou regiões, de preferência a até cerca de 2 horas do seu endereço (por exemplo, São Paulo e as cidades vizinhas onde você atende).
+- [ ] ⭐ **Mostre o endereço completo do escritório** no perfil, com número e complemento (sala, andar).
+- [ ] **Confira o alfinete no mapa.** No campo de endereço, ajuste o marcador para cair exatamente na entrada do prédio.
+- [ ] **Escreva o endereço exatamente igual em todos os lugares:** perfil, site, Instagram, cadastro da OAB e diretórios. Mesma grafia, mesma abreviação e mesmo complemento.
+- [ ] **O horário do perfil deve ser o horário em que o escritório realmente atende.** Se o atendimento presencial for só com hora marcada, deixe isso claro na descrição.
+- [ ] **Opcional:** se você também vai até o cliente, pode cadastrar **áreas atendidas** junto com o endereço (até 20 cidades ou regiões próximas).
+- [ ] **Placa ou identificação na porta ou na portaria** ajuda se o Google pedir nova verificação (às vezes ele pede um vídeo mostrando a placa, a entrada e o interior).
 
-Não use endereço de escritório virtual, caixa postal ou coworking sem atendimento presencial. O Google suspende perfis por isso.
+Se o escritório for em coworking ou sala compartilhada, ele só vale se você atender ali, em horário fixo, com identificação. Endereço de escritório virtual ou caixa postal leva à suspensão do perfil.
 
-> O fato de você atender o Brasil todo continua escrito no site e na descrição. No perfil, o Google só considera a região próxima.
+> O fato de você atender o Brasil todo continua escrito no site e na descrição. No perfil, o Google usa o endereço do escritório para mostrar você a quem busca na região.
 
 ## 3. Horários
 
@@ -37,11 +41,11 @@ Não use endereço de escritório virtual, caixa postal ou coworking sem atendim
 
 ## 4. Descrição (até 750 caracteres)
 
-Texto sugerido, sóbrio e de acordo com o Provimento nº 205/2021 da OAB (sem promessa de resultado, sem "melhor" nem "especialista", sem preços). Confira o trecho entre colchetes antes de usar:
+Texto sugerido, sóbrio e de acordo com o Provimento nº 205/2021 da OAB (sem promessa de resultado, sem "melhor" nem "especialista", sem preços):
 
-> André Oliveira é advogado inscrito na OAB/SP sob o nº 559.796 e responsável pela OLIVEIRA Sociedade Individual de Advocacia. Atua em Direito Médico e da Saúde, com foco em questões envolvendo planos de saúde, como negativas de cobertura, reajustes e cancelamentos, e também em Direito Previdenciário, Tributário, Estudantil e do Trabalho. O atendimento é feito com hora marcada, [presencialmente e/ou a distância — confirmar], para clientes de todo o país. Cada caso é analisado individualmente, a partir das informações e dos documentos enviados pelo cliente. No site oficial há guias informativos sobre os temas mais frequentes e um formulário para envio de informações sobre o caso.
+> André Oliveira é advogado inscrito na OAB/SP sob o nº 559.796 e responsável pela OLIVEIRA Sociedade Individual de Advocacia. Atua em Direito Médico e da Saúde, com foco em questões envolvendo planos de saúde, como negativas de cobertura, reajustes e cancelamentos, e também em Direito Previdenciário, Tributário, Estudantil e do Trabalho. O atendimento é feito com hora marcada, presencialmente no escritório ou a distância, para clientes de todo o país. Cada caso é analisado individualmente, a partir das informações e dos documentos enviados pelo cliente. No site oficial há guias informativos sobre os temas mais frequentes e um formulário para envio de informações sobre o caso.
 
-(685 caracteres. O Google não aceita links na descrição.)
+(Menos de 700 caracteres. O Google não aceita links na descrição.)
 
 ## 5. Serviços
 
