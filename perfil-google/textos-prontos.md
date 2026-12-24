@@ -19,6 +19,7 @@ https://andreadv.com/areas-juridicas/direito-previdenciario/inss-negou-beneficio
 https://andreadv.com/areas-juridicas/direito-do-trabalho/verbas-rescisorias-demissao
 https://andreadv.com/areas-juridicas/direito-estudantil/faculdade-reter-diploma-divida
 https://andreadv.com/areas-juridicas/direito-tributario/isencao-ir-doenca-grave
+https://andreadv.com/biblioteca
 ```
 
 > Mesmo que você não faça este passo, o Google vai encontrar os guias pelo sitemap (https://andreadv.com/sitemap.xml), que já está ligado ao Search Console. Pedir a indexação só acelera.
