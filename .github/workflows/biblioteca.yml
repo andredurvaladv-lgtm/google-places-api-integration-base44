@@ -47,7 +47,12 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh issue create --title "Biblioteca: conferir itens ($(date -u +%Y-%m-%d))" \
-            --body "A conferência semanal encontrou problemas. Os textos anteriores foram mantidos no site.
+          corpo="A conferência semanal de $(date -u +%Y-%m-%d) encontrou problemas. Os textos anteriores foram mantidos no site.
 
           $(cat biblioteca-erros.txt)"
+          aberto=$(gh issue list --state open --search "Biblioteca: conferir itens in:title" --json number --jq '.[0].number')
+          if [ -n "$aberto" ]; then
+            gh issue comment "$aberto" --body "$corpo"
+          else
+            gh issue create --title "Biblioteca: conferir itens" --body "$corpo"
+          fi

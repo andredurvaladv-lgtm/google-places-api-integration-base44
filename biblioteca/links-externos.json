@@ -1,217 +1,146 @@
 [
  {
+  "url": "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR",
+  "tipo": "pagina"
+ },
+ {
   "url": "https://www2.senado.leg.br/jspui/handle/id/864911",
-  "tipo": "online",
-  "item": "https://www2.senado.leg.br/jspui/handle/id/817051"
- },
- {
-  "url": "https://www2.senado.leg.br/bdsf/bitstream/handle/id/864911/CF88_EC139_livro.pdf",
-  "tipo": "pdf",
-  "item": "https://www2.senado.leg.br/jspui/handle/id/817051"
- },
- {
-  "url": "https://www2.senado.leg.br/jspui/handle/id/817051",
-  "tipo": "atual",
-  "item": "https://www2.senado.leg.br/jspui/handle/id/817051"
- },
- {
-  "url": "https://cem.cfm.org.br/",
-  "tipo": "online",
-  "item": "https://portal.cfm.org.br/images/PDF/cem2019.pdf"
+  "tipo": "pagina"
  },
  {
   "url": "https://portal.cfm.org.br/images/PDF/cem2019.pdf",
-  "tipo": "pdf",
-  "item": "https://portal.cfm.org.br/images/PDF/cem2019.pdf"
- },
- {
-  "url": "https://sistemas.cfm.org.br/normas/visualizar/resolucoes/BR/2023/2336",
-  "tipo": "online",
-  "item": "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2023/2336_2023.pdf"
+  "tipo": "pdf"
  },
  {
   "url": "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2023/2336_2023.pdf",
-  "tipo": "pdf",
-  "item": "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2023/2336_2023.pdf"
+  "tipo": "pdf"
  },
  {
-  "url": "https://sistemas.cfm.org.br/normas/visualizar/resolucoes/BR/2022/2314",
-  "tipo": "online",
-  "item": "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2022/2314_2022.pdf"
+  "url": "https://sistemas.cfm.org.br/normas/visualizar/resolucoes/BR/2023/2336",
+  "tipo": "pagina"
  },
  {
   "url": "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2022/2314_2022.pdf",
-  "tipo": "pdf",
-  "item": "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2022/2314_2022.pdf"
+  "tipo": "pdf"
  },
  {
-  "url": "https://sistemas.cfm.org.br/normas/visualizar/resolucoes/BR/2002/1638",
-  "tipo": "online",
-  "item": "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2002/1638_2002.pdf"
+  "url": "https://sistemas.cfm.org.br/normas/visualizar/resolucoes/BR/2022/2314",
+  "tipo": "pagina"
  },
  {
   "url": "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2002/1638_2002.pdf",
-  "tipo": "pdf",
-  "item": "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2002/1638_2002.pdf"
+  "tipo": "pdf"
  },
  {
-  "url": "https://sistemas.cfm.org.br/normas/visualizar/resolucoes/BR/2007/1821",
-  "tipo": "online",
-  "item": "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2007/1821_2007.pdf"
+  "url": "https://sistemas.cfm.org.br/normas/visualizar/resolucoes/BR/2002/1638",
+  "tipo": "pagina"
  },
  {
   "url": "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2007/1821_2007.pdf",
-  "tipo": "pdf",
-  "item": "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2007/1821_2007.pdf"
+  "tipo": "pdf"
  },
  {
-  "url": "https://sistemas.cfm.org.br/normas/visualizar/resolucoes/BR/2012/1995",
-  "tipo": "online",
-  "item": "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2012/1995_2012.pdf"
+  "url": "https://sistemas.cfm.org.br/normas/visualizar/resolucoes/BR/2007/1821",
+  "tipo": "pagina"
  },
  {
   "url": "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2012/1995_2012.pdf",
-  "tipo": "pdf",
-  "item": "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2012/1995_2012.pdf"
+  "tipo": "pdf"
  },
  {
-  "url": "https://sistemas.cfm.org.br/normas/visualizar/resolucoes/BR/2019/2232",
-  "tipo": "online",
-  "item": "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2019/2232_2019.pdf"
+  "url": "https://sistemas.cfm.org.br/normas/visualizar/resolucoes/BR/2012/1995",
+  "tipo": "pagina"
  },
  {
   "url": "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2019/2232_2019.pdf",
-  "tipo": "pdf",
-  "item": "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2019/2232_2019.pdf"
+  "tipo": "pdf"
+ },
+ {
+  "url": "https://sistemas.cfm.org.br/normas/visualizar/resolucoes/BR/2019/2232",
+  "tipo": "pagina"
  },
  {
   "url": "https://portal.cfm.org.br/buscar-normas-cfm-e-crm/",
-  "tipo": "online",
-  "item": "https://portal.cfm.org.br/buscar-normas-cfm-e-crm/"
+  "tipo": "pagina"
  },
  {
   "url": "https://www.gov.br/ans/pt-br/acesso-a-informacao/participacao-da-sociedade/atualizacao-do-rol-de-procedimentos",
-  "tipo": "online",
-  "item": "https://www.gov.br/ans/pt-br/acesso-a-informacao/participacao-da-sociedade/atualizacao-do-rol-de-procedimentos"
+  "tipo": "pagina"
  },
  {
   "url": "https://www.gov.br/ans/pt-br/acesso-a-informacao/participacao-da-sociedade/atualizacao-do-rol-de-procedimentos/anexo_i_rol_2021rn_465-2021_rn683-2026.pdf",
-  "tipo": "pdf",
-  "item": "https://www.gov.br/ans/pt-br/acesso-a-informacao/participacao-da-sociedade/atualizacao-do-rol-de-procedimentos"
+  "tipo": "pdf"
  },
  {
   "url": "https://bvsms.saude.gov.br/bvs/saudelegis/ans/2023/res0566_02_01_2023.html",
-  "tipo": "online",
-  "item": "https://bvsms.saude.gov.br/bvs/saudelegis/ans/2023/res0566_02_01_2023.html"
+  "tipo": "pagina"
  },
  {
   "url": "https://www.gov.br/ans/pt-br/arquivos/assuntos/consumidor/prazos-maximos-de-atendimento-1/Cartilha_Prazos_Mximos_de_Atendimento_2025.pdf",
-  "tipo": "pdf",
-  "item": "https://bvsms.saude.gov.br/bvs/saudelegis/ans/2023/res0566_02_01_2023.html"
- },
- {
-  "url": "https://bvsms.saude.gov.br/bvs/saudelegis/ans/2024/res0623_19_12_2024.html",
-  "tipo": "online",
-  "item": "https://www.gov.br/ans/pt-br/assuntos/operadoras/atendimento-ao-beneficiario-diretrizes-da-rn-no-623-2024-para-operadoras"
- },
- {
-  "url": "https://www.gov.br/ans/pt-br/arquivos/assuntos/espaco-da-operadora-de-plano-de-saude/atendimento-ao-beneficiario/FAQ_RN_623__17.09.25.pdf/@@download/file",
-  "tipo": "pdf",
-  "item": "https://www.gov.br/ans/pt-br/assuntos/operadoras/atendimento-ao-beneficiario-diretrizes-da-rn-no-623-2024-para-operadoras"
+  "tipo": "pdf"
  },
  {
   "url": "https://www.gov.br/ans/pt-br/assuntos/operadoras/atendimento-ao-beneficiario-diretrizes-da-rn-no-623-2024-para-operadoras",
-  "tipo": "atual",
-  "item": "https://www.gov.br/ans/pt-br/assuntos/operadoras/atendimento-ao-beneficiario-diretrizes-da-rn-no-623-2024-para-operadoras"
+  "tipo": "pagina"
  },
  {
-  "url": "https://bvsms.saude.gov.br/bvs/saudelegis/ans/2023/res0593_20_12_2023.html",
-  "tipo": "online",
-  "item": "https://www.gov.br/ans/pt-br/assuntos/consumidor/notificacao-por-inadimplencia-do-beneficiario"
+  "url": "https://bvsms.saude.gov.br/bvs/saudelegis/ans/2024/res0623_19_12_2024.html",
+  "tipo": "pagina"
  },
  {
-  "url": "https://www.gov.br/ans/pt-br/arquivos/acesso-a-informacao/participacao-da-sociedade/consultas-publicas/cp88/Perguntas_Frequentes_FAQ_RN_593_30jan2025.pdf",
-  "tipo": "pdf",
-  "item": "https://www.gov.br/ans/pt-br/assuntos/consumidor/notificacao-por-inadimplencia-do-beneficiario"
+  "url": "https://www.gov.br/ans/pt-br/arquivos/assuntos/espaco-da-operadora-de-plano-de-saude/atendimento-ao-beneficiario/FAQ_RN_623__17.09.25.pdf/@@download/file",
+  "tipo": "pdf"
  },
  {
   "url": "https://www.gov.br/ans/pt-br/assuntos/consumidor/notificacao-por-inadimplencia-do-beneficiario",
-  "tipo": "atual",
-  "item": "https://www.gov.br/ans/pt-br/assuntos/consumidor/notificacao-por-inadimplencia-do-beneficiario"
+  "tipo": "pagina"
  },
  {
-  "url": "https://www.gov.br/ans/pt-br/assuntos/consumidor/caminho-do-consumidor-1",
-  "tipo": "online",
-  "item": "https://www.gov.br/ans/pt-br/arquivos/assuntos/consumidor/caminho-do-consumidor/cartilha_relacionamento_com_o_consumidor.pdf"
+  "url": "https://www.gov.br/ans/pt-br/arquivos/acesso-a-informacao/participacao-da-sociedade/consultas-publicas/cp88/Perguntas_Frequentes_FAQ_RN_593_30jan2025.pdf",
+  "tipo": "pdf"
  },
  {
   "url": "https://www.gov.br/ans/pt-br/arquivos/assuntos/consumidor/caminho-do-consumidor/Cartilha_Relacionamento_com_o_Consumidor.pdf",
-  "tipo": "pdf",
-  "item": "https://www.gov.br/ans/pt-br/arquivos/assuntos/consumidor/caminho-do-consumidor/cartilha_relacionamento_com_o_consumidor.pdf"
+  "tipo": "pdf"
  },
  {
-  "url": "https://www.gov.br/ans/pt-br/arquivos/assuntos/consumidor/caminho-do-consumidor/cartilha_relacionamento_com_o_consumidor.pdf",
-  "tipo": "atual",
-  "item": "https://www.gov.br/ans/pt-br/arquivos/assuntos/consumidor/caminho-do-consumidor/cartilha_relacionamento_com_o_consumidor.pdf"
- },
- {
-  "url": "https://legis.senado.leg.br/norma/41502636",
-  "tipo": "online",
-  "item": "https://noticias.stf.jus.br/postsnoticias/stf-fixa-criterios-para-que-planos-de-saude-cubram-tratamentos-fora-da-lista-da-ans/"
+  "url": "https://www.gov.br/ans/pt-br/assuntos/consumidor/caminho-do-consumidor-1",
+  "tipo": "pagina"
  },
  {
   "url": "https://noticias.stf.jus.br/postsnoticias/stf-fixa-criterios-para-que-planos-de-saude-cubram-tratamentos-fora-da-lista-da-ans/",
-  "tipo": "atual",
-  "item": "https://noticias.stf.jus.br/postsnoticias/stf-fixa-criterios-para-que-planos-de-saude-cubram-tratamentos-fora-da-lista-da-ans/"
+  "tipo": "pagina"
  },
  {
   "url": "https://portal.cfm.org.br/wp-content/uploads/2024/03/Manual-de-publicidade-completo.pdf",
-  "tipo": "pdf",
-  "item": "https://portal.cfm.org.br/wp-content/uploads/2024/03/Manual-de-publicidade-completo.pdf"
- },
- {
-  "url": "https://doi.org/10.7476/9788575412749",
-  "tipo": "online",
-  "item": "https://books.scielo.org/id/k9jnh"
+  "tipo": "pdf"
  },
  {
   "url": "https://books.scielo.org/id/k9jnh",
-  "tipo": "atual",
-  "item": "https://books.scielo.org/id/k9jnh"
+  "tipo": "pagina"
  },
  {
   "url": "https://books.scielo.org/id/6bmrk",
-  "tipo": "online",
-  "item": "https://books.scielo.org/id/6bmrk"
+  "tipo": "pagina"
  },
  {
   "url": "https://books.scielo.org/id/4ndgv",
-  "tipo": "online",
-  "item": "https://books.scielo.org/id/4ndgv"
+  "tipo": "pagina"
  },
  {
   "url": "https://static.scielo.org/scielobooks/4ndgv/pdf/paim-9788575413593.pdf",
-  "tipo": "pdf",
-  "item": "https://books.scielo.org/id/4ndgv"
- },
- {
-  "url": "https://books.scielo.org/id/wnz6g",
-  "tipo": "online",
-  "item": "https://static.scielo.org/scielobooks/wnz6g/pdf/schramm-9788575415405.pdf"
+  "tipo": "pdf"
  },
  {
   "url": "https://static.scielo.org/scielobooks/wnz6g/pdf/schramm-9788575415405.pdf",
-  "tipo": "pdf",
-  "item": "https://static.scielo.org/scielobooks/wnz6g/pdf/schramm-9788575415405.pdf"
+  "tipo": "pdf"
+ },
+ {
+  "url": "https://books.scielo.org/id/wnz6g",
+  "tipo": "pagina"
  },
  {
   "url": "https://www2.senado.leg.br/jspui/handle/id/961972",
-  "tipo": "online",
-  "item": "https://www2.senado.leg.br/jspui/handle/id/961972"
- },
- {
-  "url": "https://www2.senado.leg.br/bdsf/bitstream/handle/id/961972/Vade_mecum_Senado_Federal_4ed_2026.pdf",
-  "tipo": "pdf",
-  "item": "https://www2.senado.leg.br/jspui/handle/id/961972"
+  "tipo": "pagina"
  }
 ]
