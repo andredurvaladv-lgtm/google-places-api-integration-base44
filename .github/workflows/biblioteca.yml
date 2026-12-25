@@ -1,0 +1,53 @@
+name: Biblioteca - atualizar textos e conferir links
+
+# Toda segunda-feira (09:17 UTC = 06:17 em Brasília):
+# 1. confere o texto de cada lei no Planalto; se mudou, grava a nova versão em biblioteca/textos/
+#    (o site andreadv.com/biblioteca lê esses arquivos, então a mudança aparece sozinha);
+# 2. confere se os links externos (CFM, ANS, Senado, STF, SciELO) continuam abrindo.
+# Se algo falhar, o texto anterior é mantido e um aviso (issue) é aberto neste repositório.
+on:
+  schedule:
+    - cron: "17 9 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: biblioteca
+  cancel-in-progress: false
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Conferir e atualizar os textos das leis
+        run: node biblioteca/atualizar.mjs
+      - name: Conferir os links externos
+        run: node biblioteca/links.mjs
+      - name: Gravar alterações
+        run: |
+          if git status --porcelain biblioteca/ | grep -q .; then
+            git config user.name "biblioteca-bot"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add biblioteca/
+            git commit -m "Biblioteca: conferência de $(date -u +%Y-%m-%d)"
+            git push
+          else
+            echo "Nenhuma alteração."
+          fi
+      - name: Abrir aviso se algo falhou
+        if: hashFiles('biblioteca-erros.txt') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create --title "Biblioteca: conferir itens ($(date -u +%Y-%m-%d))" \
+            --body "A conferência semanal encontrou problemas. Os textos anteriores foram mantidos no site.
+
+          $(cat biblioteca-erros.txt)"
