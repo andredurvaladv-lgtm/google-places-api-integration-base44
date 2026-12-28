@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-25T05:52:02.402Z",
+ "atualizado_em": "2026-12-28T10:17:31.679Z",
  "leis": [
   {
    "slug": "constituicao-1988",
@@ -12,7 +12,7 @@
    "ok": true,
    "erro": null,
    "mudou": false,
-   "verificado_em": "2026-12-25T05:51:54.134Z",
+   "verificado_em": "2026-12-28T10:17:23.506Z",
    "alterado_em": "2026-12-25T05:36:35.534Z",
    "versao_parser": 1,
    "observacao_versao": "compilado (mais limpo; mesmo conteúdo do constituicao.htm, inclui EC 143/2026)"
@@ -28,7 +28,7 @@
    "ok": true,
    "erro": null,
    "mudou": false,
-   "verificado_em": "2026-12-25T05:51:54.181Z",
+   "verificado_em": "2026-12-28T10:17:23.564Z",
    "alterado_em": "2026-12-25T05:36:35.576Z",
    "versao_parser": 1,
    "observacao_versao": "única versão"
@@ -44,7 +44,7 @@
    "ok": true,
    "erro": null,
    "mudou": false,
-   "verificado_em": "2026-12-25T05:51:54.182Z",
+   "verificado_em": "2026-12-28T10:17:23.565Z",
    "alterado_em": "2026-12-25T05:36:35.577Z",
    "versao_parser": 1,
    "observacao_versao": "versão principal: o l9656compilado.htm está desatualizado (não traz a Lei 15.233/2025)"
@@ -60,7 +60,7 @@
    "ok": true,
    "erro": null,
    "mudou": false,
-   "verificado_em": "2026-12-25T05:51:54.183Z",
+   "verificado_em": "2026-12-28T10:17:23.566Z",
    "alterado_em": "2026-12-25T05:36:35.578Z",
    "versao_parser": 1,
    "observacao_versao": "única versão"
@@ -76,7 +76,7 @@
    "ok": true,
    "erro": null,
    "mudou": false,
-   "verificado_em": "2026-12-25T05:51:56.095Z",
+   "verificado_em": "2026-12-28T10:17:25.143Z",
    "alterado_em": "2026-12-25T05:36:36.926Z",
    "versao_parser": 1,
    "observacao_versao": "única versão"
@@ -92,7 +92,7 @@
    "ok": true,
    "erro": null,
    "mudou": false,
-   "verificado_em": "2026-12-25T05:51:56.515Z",
+   "verificado_em": "2026-12-28T10:17:25.709Z",
    "alterado_em": "2026-12-25T05:36:38.035Z",
    "versao_parser": 1,
    "observacao_versao": "compilado"
@@ -108,7 +108,7 @@
    "ok": true,
    "erro": null,
    "mudou": false,
-   "verificado_em": "2026-12-25T05:51:56.785Z",
+   "verificado_em": "2026-12-28T10:17:25.999Z",
    "alterado_em": "2026-12-25T05:36:38.039Z",
    "versao_parser": 1,
    "observacao_versao": "compilada"
@@ -124,7 +124,7 @@
    "ok": true,
    "erro": null,
    "mudou": false,
-   "verificado_em": "2026-12-25T05:51:57.068Z",
+   "verificado_em": "2026-12-28T10:17:26.272Z",
    "alterado_em": "2026-12-25T05:36:38.461Z",
    "versao_parser": 1,
    "observacao_versao": "compilado"
@@ -140,7 +140,7 @@
    "ok": true,
    "erro": null,
    "mudou": false,
-   "verificado_em": "2026-12-25T05:51:57.308Z",
+   "verificado_em": "2026-12-28T10:17:26.503Z",
    "alterado_em": "2026-12-25T05:36:38.917Z",
    "versao_parser": 1,
    "observacao_versao": "única versão"
@@ -156,7 +156,7 @@
    "ok": true,
    "erro": null,
    "mudou": false,
-   "verificado_em": "2026-12-25T05:51:57.485Z",
+   "verificado_em": "2026-12-28T10:17:26.679Z",
    "alterado_em": "2026-12-25T05:36:39.150Z",
    "versao_parser": 1,
    "observacao_versao": "única versão"
@@ -172,7 +172,7 @@
    "ok": true,
    "erro": null,
    "mudou": false,
-   "verificado_em": "2026-12-25T05:51:57.601Z",
+   "verificado_em": "2026-12-28T10:17:26.851Z",
    "alterado_em": "2026-12-25T05:36:39.154Z",
    "versao_parser": 1,
    "observacao_versao": "versão principal: o l9434compilado.htm mantém o antigo parágrafo único do art. 10 sem riscar, junto com o § 1º atual"
@@ -188,7 +188,7 @@
    "ok": true,
    "erro": null,
    "mudou": false,
-   "verificado_em": "2026-12-25T05:51:57.663Z",
+   "verificado_em": "2026-12-28T10:17:26.856Z",
    "alterado_em": "2026-12-25T05:36:39.369Z",
    "versao_parser": 1,
    "observacao_versao": "única versão"
@@ -204,7 +204,7 @@
    "ok": true,
    "erro": null,
    "mudou": false,
-   "verificado_em": "2026-12-25T05:51:57.781Z",
+   "verificado_em": "2026-12-28T10:17:27.032Z",
    "alterado_em": "2026-12-25T05:36:39.379Z",
    "versao_parser": 1,
    "observacao_versao": "compilado (o l10.741.htm tem redação antiga do art. 101 sem riscar)"
@@ -220,7 +220,7 @@
    "ok": true,
    "erro": null,
    "mudou": false,
-   "verificado_em": "2026-12-25T05:51:57.838Z",
+   "verificado_em": "2026-12-28T10:17:27.036Z",
    "alterado_em": "2026-12-25T05:36:39.589Z",
    "versao_parser": 1,
    "observacao_versao": "única versão"
@@ -236,7 +236,7 @@
    "ok": true,
    "erro": null,
    "mudou": false,
-   "verificado_em": "2026-12-25T05:51:58.148Z",
+   "verificado_em": "2026-12-28T10:17:27.403Z",
    "alterado_em": "2026-12-25T05:36:39.834Z",
    "versao_parser": 1,
    "observacao_versao": "única versão"
@@ -252,7 +252,7 @@
    "ok": true,
    "erro": null,
    "mudou": false,
-   "verificado_em": "2026-12-25T05:51:58.217Z",
+   "verificado_em": "2026-12-28T10:17:27.583Z",
    "alterado_em": "2026-12-25T05:36:40.052Z",
    "versao_parser": 1,
    "observacao_versao": "única versão"
@@ -268,7 +268,7 @@
    "ok": true,
    "erro": null,
    "mudou": false,
-   "verificado_em": "2026-12-25T05:51:58.327Z",
+   "verificado_em": "2026-12-28T10:17:27.594Z",
    "alterado_em": "2026-12-25T05:36:40.060Z",
    "versao_parser": 1,
    "observacao_versao": "única versão"
@@ -284,7 +284,7 @@
    "ok": true,
    "erro": null,
    "mudou": false,
-   "verificado_em": "2026-12-25T05:51:58.392Z",
+   "verificado_em": "2026-12-28T10:17:27.975Z",
    "alterado_em": "2026-12-25T05:36:40.272Z",
    "versao_parser": 1,
    "observacao_versao": "versão principal: o l8213compilado.htm traz como vigente a redação da MP 1.355/2026 (vigência encerrada) no art. 115, VI, e não tem o art. 124-G (Lei 15.327/2026)"
@@ -300,7 +300,7 @@
    "ok": true,
    "erro": null,
    "mudou": false,
-   "verificado_em": "2026-12-25T05:51:58.700Z",
+   "verificado_em": "2026-12-28T10:17:27.976Z",
    "alterado_em": "2026-12-25T05:36:40.283Z",
    "versao_parser": 1,
    "observacao_versao": "versão principal: o d3048compilado.htm está desatualizado (ex.: arts. 68 e 142 sem a redação do Decreto 10.410/2020)"
@@ -316,7 +316,7 @@
    "ok": true,
    "erro": null,
    "mudou": false,
-   "verificado_em": "2026-12-25T05:51:58.702Z",
+   "verificado_em": "2026-12-28T10:17:27.978Z",
    "alterado_em": "2026-12-25T05:36:41.230Z",
    "versao_parser": 1,
    "observacao_versao": "única versão"
@@ -332,7 +332,7 @@
    "ok": true,
    "erro": null,
    "mudou": false,
-   "verificado_em": "2026-12-25T05:51:59.064Z",
+   "verificado_em": "2026-12-28T10:17:28.497Z",
    "alterado_em": "2026-12-25T05:36:41.680Z",
    "versao_parser": 1,
    "observacao_versao": "compilado"
@@ -348,7 +348,7 @@
    "ok": true,
    "erro": null,
    "mudou": false,
-   "verificado_em": "2026-12-25T05:51:59.537Z",
+   "verificado_em": "2026-12-28T10:17:28.502Z",
    "alterado_em": "2026-12-25T05:36:41.848Z",
    "versao_parser": 1,
    "observacao_versao": "compilada"
@@ -364,7 +364,7 @@
    "ok": true,
    "erro": null,
    "mudou": false,
-   "verificado_em": "2026-12-25T05:51:59.621Z",
+   "verificado_em": "2026-12-28T10:17:28.692Z",
    "alterado_em": "2026-12-25T05:36:41.893Z",
    "versao_parser": 1,
    "observacao_versao": "única versão"
@@ -380,7 +380,7 @@
    "ok": true,
    "erro": null,
    "mudou": false,
-   "verificado_em": "2026-12-25T05:51:59.724Z",
+   "verificado_em": "2026-12-28T10:17:28.870Z",
    "alterado_em": "2026-12-25T05:36:42.082Z",
    "versao_parser": 1,
    "observacao_versao": "compilado (o del5452.htm deixa lacunas/duplicatas)"
@@ -396,7 +396,7 @@
    "ok": true,
    "erro": null,
    "mudou": false,
-   "verificado_em": "2026-12-25T05:51:59.801Z",
+   "verificado_em": "2026-12-28T10:17:29.061Z",
    "alterado_em": "2026-12-25T05:36:42.373Z",
    "versao_parser": 1,
    "observacao_versao": "versão principal: o l8036compilada.htm está desatualizado (ex.: art. 9º, § 9º, na redação da MP 848/2018 e não da Lei 13.778/2018)"
@@ -412,7 +412,7 @@
    "ok": true,
    "erro": null,
    "mudou": false,
-   "verificado_em": "2026-12-25T05:52:00.115Z",
+   "verificado_em": "2026-12-28T10:17:29.187Z",
    "alterado_em": "2026-12-25T05:36:42.758Z",
    "versao_parser": 1,
    "observacao_versao": "versão principal: o l7998compilado.htm omite o art. 11, V"
@@ -428,7 +428,7 @@
    "ok": true,
    "erro": null,
    "mudou": false,
-   "verificado_em": "2026-12-25T05:52:00.556Z",
+   "verificado_em": "2026-12-28T10:17:29.374Z",
    "alterado_em": "2026-12-25T05:36:43.265Z",
    "versao_parser": 1,
    "observacao_versao": "compilado"
@@ -444,7 +444,7 @@
    "ok": true,
    "erro": null,
    "mudou": false,
-   "verificado_em": "2026-12-25T05:52:01.006Z",
+   "verificado_em": "2026-12-28T10:17:29.787Z",
    "alterado_em": "2026-12-25T05:36:43.412Z",
    "versao_parser": 1,
    "observacao_versao": "única versão"
